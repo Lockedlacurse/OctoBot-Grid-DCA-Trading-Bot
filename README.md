@@ -24,4 +24,4 @@
 ## Download & Releases
 
 Ready to start automated trading? Get the latest version of the bot and access all available packages on our [Releases Page](../../releases).
-                                   
+                                    
